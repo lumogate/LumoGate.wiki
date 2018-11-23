@@ -1,7 +1,5 @@
 # Getting Started: How do I start using LumoGate Software?
 
-***
-
 LumoGate helps you create, secure, manage and monetize public/guest WiFi hotspots. This WiFi management software is ideal for personal use or small and medium businesses to manage their WiFi Advertising, WiFi Monetization & WiFi Security.
 
 Follow these steps to start using LumoGate WiFi Management Software on your windows system!
@@ -14,6 +12,8 @@ Follow these steps to start using LumoGate WiFi Management Software on your wind
 
 # Table of Contents
 *   [1. Install LumoGate vX.Y.exe Setup](https://github.com/lumogate/LumoGate/wiki/Get-Started#1-install-lumogate-vxyexe-setup)
+* [2. Launch LumoGate Software](https://github.com/lumogate/LumoGate/wiki/Get-Started#2-launch-lumogate-software)
+* [3. Start Preferred Service](https://github.com/lumogate/LumoGate/wiki/Get-Started#3-start-preferred-service)
 
 ***
 
