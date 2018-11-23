@@ -1,4 +1,4 @@
-# **Welcome to the LumoGate wiki!**
+# **Welcome to the LumoGate Wiki!**
 
 LumoGate is a professional Wireless LAN Software solution designed to provide secured and regulated Wifi Internet access to your customers. 
 
