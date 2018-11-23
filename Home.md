@@ -7,6 +7,6 @@ LumoGate locks down Internet access to anyone that's not authenticated or has no
 Captive Portal is the technology that forces an unauthenticated user on a Wifi Hotspot to login through a browser to have access to the Internet. LumoGate acts as a hotspot firewall and management software that control authentication, bandwidth management, session usage, internet traffic log . LumoGate is the simplest yet complete, intuitive tool to manage your personal hotspot or public Wifi HotSpot in Internet Cafes, Schools, Hotels, Restaurants, etc...
 
 
-1. [LumoGate Get Started](https://lumogate)
+1. [LumoGate Get Started](https://github.com/lumogate/LumoGate/wiki/LumoGate-Get-Started)
 
-2. [LumoGate Documentation](https://lumogate )
+2. [LumoGate Documentation](https://github.com/lumogate/LumoGate/wiki/LumoGate-Documentation)
