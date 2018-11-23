@@ -19,17 +19,24 @@ Captive Portal is the technology that forces an unauthenticated user on a Wifi H
 * Customiseable Configurations
 * Bandwidth Throttling
 * Prepaid-Codes
-* Free web sites
-* Port and service filter
-* Firewall
+* Free Web Sites
+* Application & Service Filtering
+* IP Block List / Web Filtering / Port Filtering
 * Blocking of file sharing
 * URL-log files
-* Statistics & Logs
+* Extensive reporting feature (Statistics & Logs)
 * SMS Authentication
 * DNS, DHCP and NAT
 * Free Access via: 
- * Facebook
+  * Facebook
   * Twitter
   * Google+
 * PayPal Integration
 * RADIUS support
+* Blackout Period - block Internet access during a certain time period within a day (e.g. 8pm - 11pm)
+* Client Isolation
+* Tool to email log periodically
+* Multiple Languages Support
+* Option to remove inactive user accounts automatically
+
+We also encourage you to suggest new features you would love to see implemented
