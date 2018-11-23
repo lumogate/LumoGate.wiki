@@ -15,3 +15,6 @@ Follow these steps to start using LumoGate WiFi Management Software on your wind
 
 ## 1. Install LumoGate vX.Y.exe Setup 
 
+* Locate and double-click the .exe file. (It will usually be in your Downloads folder.)
+* A dialog box will appear. Follow the instructions to install the software.
+* The software will be installed. You can now open the application from the desktop or the Start menu (Windows 7) or the Start Screen (Windows 8/8.1/10).
