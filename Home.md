@@ -32,3 +32,4 @@ Captive Portal is the technology that forces an unauthenticated user on a Wifi H
 ** Twitter
 ** Google+
 * PayPal Integration
+* RADIUS support
