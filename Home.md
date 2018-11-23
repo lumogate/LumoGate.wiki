@@ -27,9 +27,9 @@ Captive Portal is the technology that forces an unauthenticated user on a Wifi H
 * Statistics & Logs
 * SMS Authentication
 * DNS, DHCP and NAT
-* Free Access via:
-** Facebook
-** Twitter
-** Google+
+* Free Access via: 
+* * Facebook
+* * Twitter
+* * Google+
 * PayPal Integration
 * RADIUS support
