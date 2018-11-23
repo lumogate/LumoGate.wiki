@@ -12,9 +12,11 @@ Captive Portal is the technology that forces an unauthenticated user on a Wifi H
 2. [LumoGate Documentation](https://github.com/lumogate/LumoGate/wiki/LumoGate-Documentation)
 
 ## TO-DO LIST
-
+* Approve Web Registration
+* Notifications to Users
 * Accepting "T&Cs"
 * Passive Login
+* Customiseable Configurations
 * Bandwidth Throttling
 * Prepaid-Codes
 * Free web sites
@@ -22,6 +24,7 @@ Captive Portal is the technology that forces an unauthenticated user on a Wifi H
 * Firewall
 * Blocking of file sharing
 * URL-log files
+* Statistics & Logs
 * SMS Authentication
 * DNS, DHCP and NAT
 * Free Access via:
