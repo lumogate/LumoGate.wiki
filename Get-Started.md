@@ -40,20 +40,3 @@ Follow these steps to start using LumoGate WiFi Management Software on your wind
 
 The following steps are optional. As they only apply to the Captive Portal Mode.
 
-## 4. Data Plan
-
-* Choose service (Captive Portal / Internet Sharing / Wireless Hotspot) and click to start. Once service is started icon turns green.
-
-***
-
-## 5. User Account
-
-* Choose service (Captive Portal / Internet Sharing / Wireless Hotspot) and click to start. Once service is started icon turns green.
-
-***
-
-## 6. User Data Subscription
-
-* Choose service (Captive Portal / Internet Sharing / Wireless Hotspot) and click to start. Once service is started icon turns green.
-
-***
